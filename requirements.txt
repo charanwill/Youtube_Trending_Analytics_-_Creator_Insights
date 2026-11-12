@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+flask
+pytrends
+Streamlit
+ftfy
+scipy
+gunicorn

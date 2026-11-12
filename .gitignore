@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large offline files (>100MB)
+youtube.db
+*.pkl
+models/
+
+# IDE settings
+.vscode/
+data/
+*.csv
